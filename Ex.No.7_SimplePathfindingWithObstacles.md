@@ -28,7 +28,7 @@ Go to: Inspector → Add Component → NavMeshObstacle and Check: ✅ "Carve"
 11. Run the program
 ```  
 ### Program:
-```
+```C#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
