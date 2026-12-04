@@ -22,7 +22,7 @@ Your cube should only jump when touching the ground
 ```
 ###
 **Program **
-```
+```C#
 using UnityEngine;
 
 public class PlayerJump : MonoBehaviour
