@@ -169,7 +169,7 @@ behaviors:
 
 #### After Training
 
-<img width="1917" height="1017" alt="Screenshot 2026-12-04 103351" src="https://github.com/user-attachments/assets/a91bf624-5db6-4cb3-ba4d-7ae5dd2dea09" />
+<img width="1920" height="982" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/c49a0870-f2ac-4f5b-b8e7-3e9c61ac7546" />
 
 ### Result:
 Thus the AI character was trained using reinforcement learning.
