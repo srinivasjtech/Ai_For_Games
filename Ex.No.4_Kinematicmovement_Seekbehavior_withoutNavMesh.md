@@ -24,7 +24,7 @@ To write a program to simulate the process of seek and Flee behavior in Unity wi
 14. Stop the program
     
 ### Program:
-```
+```C#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
