@@ -1,4 +1,4 @@
-# Ex.No: 10 – IMPLEMENTATION OF 2D GAME
+# Ex.No: 10 – IMPLEMENTATION OF 2D TURN BASED STRATEGY GAME
 
 ## **DATE:** 06-12-2026
 
@@ -6,7 +6,7 @@
 
 ## AIM:
 
-To develop a 2D strategy-based battle game named "Grid Skirmish – AI Tactical Battle" using Unity, in which enemy units use Artificial Intelligence to make decisions, move strategically, select targets and attack the player's units.
+To develop a 2D turn based strategy battle game named "Grid Skirmish – AI Tactical Battle" using Unity, in which enemy units use Artificial Intelligence to make decisions, move strategically, select targets and attack the player's units.
 
 ## ALGORITHM:
 
@@ -495,4 +495,4 @@ public class GridSkirmishVisual : MonoBehaviour
 
 ## RESULT:
 
-Thus, the 2D strategy-based game "Grid Skirmish – AI Tactical Battle" was successfully developed using Unity and implemented using Artificial Intelligence techniques such as Utility-Based Decision Making and Breadth-First Search (BFS).
+Thus, the 2D Turn based strategy game "Grid Skirmish – AI Tactical Battle" was successfully developed using Unity and implemented using Artificial Intelligence techniques such as Utility-Based Decision Making and Breadth-First Search (BFS).
